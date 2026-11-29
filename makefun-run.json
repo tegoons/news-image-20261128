@@ -1,0 +1,7 @@
+{
+  "harness": "gemini",
+  "provider": "google",
+  "model": "gemini",
+  "mcp": "none",
+  "instructions": "none"
+}
